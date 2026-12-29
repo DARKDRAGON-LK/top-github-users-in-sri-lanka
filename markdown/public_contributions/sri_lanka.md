@@ -5,7 +5,7 @@
 	<img align="right" width="200" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/800px-Flag_of_Sri_Lanka.svg.png" alt="Sri Lanka">
 </a>
 
-The `public contributions` by users in Sri Lanka on `2026/12/28 5:13 PM UTC`. This list contains users from `Sri Lanka` and cities `Colombo` `Kandy` `Gampaha` `Galle` `Jaffna` `Matara`.
+The `public contributions` by users in Sri Lanka on `2026/12/29 2:11 AM UTC`. This list contains users from `Sri Lanka` and cities `Colombo` `Kandy` `Gampaha` `Galle` `Jaffna` `Matara`.
 
 There are `1 countries` and `6 cities` can be found [here](https://github.com/DARKDRAGON-LK/top-github-users-in-sri-lanka).
 
@@ -128,7 +128,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>No Company</td>
 		<td><a href="https://twitter.com/nuuuwan">nuuuwan</a></td>
 		<td>Colombo, Sri Lanka</td>
-		<td>117762</td>
+		<td>117857</td>
 	</tr>
 	<tr>
 		<td>3</td>
@@ -141,7 +141,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>Clyso </td>
 		<td>No Twitter Username</td>
 		<td>Colombo,Sri Lanka</td>
-		<td>88503</td>
+		<td>88554</td>
 	</tr>
 	<tr>
 		<td>4</td>
@@ -180,7 +180,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>Software Engineering Undergrad @<br/>Sltc<br/></td>
 		<td>No Twitter Username</td>
 		<td>Colombo, Sri Lanka</td>
-		<td>5319</td>
+		<td>5328</td>
 	</tr>
 	<tr>
 		<td>7</td>
@@ -206,7 +206,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>No Company</td>
 		<td><a href="https://twitter.com/k_keeththigan">k_keeththigan</a></td>
 		<td>Jaffna, Sri Lanka</td>
-		<td>5061</td>
+		<td>5066</td>
 	</tr>
 	<tr>
 		<td>9</td>
@@ -219,7 +219,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>@wso2 @ballerina-lang @ballerina-platform </td>
 		<td><a href="https://twitter.com/ayesh363">ayesh363</a></td>
 		<td>Colombo, Sri Lanka</td>
-		<td>4094</td>
+		<td>4103</td>
 	</tr>
 	<tr>
 		<td>10</td>
@@ -232,7 +232,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>Sitecore </td>
 		<td>No Twitter Username</td>
 		<td>Colombo</td>
-		<td>3829</td>
+		<td>3851</td>
 	</tr>
 	<tr>
 		<td>11</td>
@@ -271,7 +271,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Colombo, Sri Lanka</td>
-		<td>3577</td>
+		<td>3584</td>
 	</tr>
 	<tr>
 		<td>14</td>
@@ -349,7 +349,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>Inqbaytor </td>
 		<td>No Twitter Username</td>
 		<td>Galle, Sri Lanka</td>
-		<td>3061</td>
+		<td>3062</td>
 	</tr>
 	<tr>
 		<td>20</td>
@@ -549,6 +549,19 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 	<tr>
 		<td>35</td>
 		<td>
+			<a href="https://github.com/JordanCJ7">
+				<img src="https://avatars.githubusercontent.com/u/179315433?s=72&u=254c4ba128cd9330d4e20b81d3b375905415149f&v=4" width="24" alt="Avatar of JordanCJ7"> JordanCJ7
+			</a><br/>
+			Janitha Gamage
+		</td>
+		<td>@furolabs </td>
+		<td><a href="https://twitter.com/JanithaGamage01">JanithaGamage01</a></td>
+		<td>Malabe, Colombo</td>
+		<td>1829</td>
+	</tr>
+	<tr>
+		<td>36</td>
+		<td>
 			<a href="https://github.com/MaleeshaKumarage">
 				<img src="https://avatars.githubusercontent.com/u/26670053?s=72&u=e5caa8df6848a9a93892c3a0c1187c23e3f71a4b&v=4" width="24" alt="Avatar of MaleeshaKumarage"> MaleeshaKumarage
 			</a><br/>
@@ -558,19 +571,6 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>No Twitter Username</td>
 		<td>colombo</td>
 		<td>1826</td>
-	</tr>
-	<tr>
-		<td>36</td>
-		<td>
-			<a href="https://github.com/JordanCJ7">
-				<img src="https://avatars.githubusercontent.com/u/179315433?s=72&u=254c4ba128cd9330d4e20b81d3b375905415149f&v=4" width="24" alt="Avatar of JordanCJ7"> JordanCJ7
-			</a><br/>
-			Janitha Gamage
-		</td>
-		<td>@furolabs </td>
-		<td><a href="https://twitter.com/JanithaGamage01">JanithaGamage01</a></td>
-		<td>Malabe, Colombo</td>
-		<td>1822</td>
 	</tr>
 	<tr>
 		<td>37</td>
@@ -609,7 +609,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>@titancore-hq </td>
 		<td><a href="https://twitter.com/tjthavarshan">tjthavarshan</a></td>
 		<td>Colombo, Sri Lanka</td>
-		<td>1713</td>
+		<td>1724</td>
 	</tr>
 	<tr>
 		<td>40</td>
@@ -843,7 +843,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Colombo, Sri Lanka</td>
-		<td>1341</td>
+		<td>1345</td>
 	</tr>
 	<tr>
 		<td>58</td>
@@ -1038,7 +1038,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>Rapidload </td>
 		<td><a href="https://twitter.com/shakeeb_x">shakeeb_x</a></td>
 		<td>Colombo, Sri Lanka</td>
-		<td>1081</td>
+		<td>1083</td>
 	</tr>
 	<tr>
 		<td>73</td>
@@ -1103,7 +1103,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>@teskilllabs  </td>
 		<td><a href="https://twitter.com/JayDimal">JayDimal</a></td>
 		<td>Galle</td>
-		<td>995</td>
+		<td>998</td>
 	</tr>
 	<tr>
 		<td>78</td>
@@ -1134,6 +1134,19 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 	<tr>
 		<td>80</td>
 		<td>
+			<a href="https://github.com/DewmithMihisara">
+				<img src="https://avatars.githubusercontent.com/u/124574193?s=72&u=67ea52d05ca26a56f26a76f6730ab47a06a30c0d&v=4" width="24" alt="Avatar of DewmithMihisara"> DewmithMihisara
+			</a><br/>
+			Dewmith Mihisara
+		</td>
+		<td>H-code Solutions </td>
+		<td><a href="https://twitter.com/Zyne_Galata">Zyne_Galata</a></td>
+		<td>Galle, Sri Lanka</td>
+		<td>937</td>
+	</tr>
+	<tr>
+		<td>81</td>
+		<td>
 			<a href="https://github.com/luqmanbooso">
 				<img src="https://avatars.githubusercontent.com/u/131631632?s=72&u=9513600e281bd57f2d470b0767a223d0bb42b6fd&v=4" width="24" alt="Avatar of luqmanbooso"> luqmanbooso
 			</a><br/>
@@ -1143,19 +1156,6 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>No Twitter Username</td>
 		<td>Colombo</td>
 		<td>937</td>
-	</tr>
-	<tr>
-		<td>81</td>
-		<td>
-			<a href="https://github.com/DewmithMihisara">
-				<img src="https://avatars.githubusercontent.com/u/124574193?s=72&u=67ea52d05ca26a56f26a76f6730ab47a06a30c0d&v=4" width="24" alt="Avatar of DewmithMihisara"> DewmithMihisara
-			</a><br/>
-			Dewmith Mihisara
-		</td>
-		<td>H-code Solutions </td>
-		<td><a href="https://twitter.com/Zyne_Galata">Zyne_Galata</a></td>
-		<td>Galle, Sri Lanka</td>
-		<td>936</td>
 	</tr>
 	<tr>
 		<td>82</td>
@@ -1285,7 +1285,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>Undergraduate At Nsbm Green<br/>University<br/></td>
 		<td>No Twitter Username</td>
 		<td> Colombo,Srilanka</td>
-		<td>869</td>
+		<td>871</td>
 	</tr>
 	<tr>
 		<td>92</td>
@@ -1719,6 +1719,19 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 	<tr>
 		<td>125</td>
 		<td>
+			<a href="https://github.com/madushas">
+				<img src="https://avatars.githubusercontent.com/u/44031016?s=72&u=5c16fa9114a9201232f8a7e85e9473c43fbd8ffd&v=4" width="24" alt="Avatar of madushas"> madushas
+			</a><br/>
+			_MadushaSandaruwan
+		</td>
+		<td>Wirity Labs </td>
+		<td><a href="https://twitter.com/_MadushaS">_MadushaS</a></td>
+		<td>Galle, Sri Lanka</td>
+		<td>592</td>
+	</tr>
+	<tr>
+		<td>126</td>
+		<td>
 			<a href="https://github.com/BackendExpert">
 				<img src="https://avatars.githubusercontent.com/u/138636749?s=72&u=c62a79c4ab5a418feead26840f78f1491b8c2e43&v=4" width="24" alt="Avatar of BackendExpert"> BackendExpert
 			</a><br/>
@@ -1730,7 +1743,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>587</td>
 	</tr>
 	<tr>
-		<td>126</td>
+		<td>127</td>
 		<td>
 			<a href="https://github.com/seevali">
 				<img src="https://avatars.githubusercontent.com/u/334594?s=72&u=f2e9a226922924c1aad561917128f2c0b21f5ad3&v=4" width="24" alt="Avatar of seevali"> seevali
@@ -1743,7 +1756,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>586</td>
 	</tr>
 	<tr>
-		<td>127</td>
+		<td>128</td>
 		<td>
 			<a href="https://github.com/Sandakan">
 				<img src="https://avatars.githubusercontent.com/u/45460443?s=72&u=2bd17d10707f63cf9697e1b0f2eb0d5e8a55035b&v=4" width="24" alt="Avatar of Sandakan"> Sandakan
@@ -1754,19 +1767,6 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>No Twitter Username</td>
 		<td>Colombo, Sri Lanka</td>
 		<td>579</td>
-	</tr>
-	<tr>
-		<td>128</td>
-		<td>
-			<a href="https://github.com/madushas">
-				<img src="https://avatars.githubusercontent.com/u/44031016?s=72&u=5c16fa9114a9201232f8a7e85e9473c43fbd8ffd&v=4" width="24" alt="Avatar of madushas"> madushas
-			</a><br/>
-			_MadushaSandaruwan
-		</td>
-		<td>Wirity Labs </td>
-		<td><a href="https://twitter.com/_MadushaS">_MadushaS</a></td>
-		<td>Galle, Sri Lanka</td>
-		<td>573</td>
 	</tr>
 	<tr>
 		<td>129</td>
@@ -2083,6 +2083,19 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 	<tr>
 		<td>153</td>
 		<td>
+			<a href="https://github.com/nirangadh">
+				<img src="https://avatars.githubusercontent.com/u/12935728?s=72&u=e3fa578eece9144e19efa8f3f109937ee1b7bc81&v=4" width="24" alt="Avatar of nirangadh"> nirangadh
+			</a><br/>
+			Niranga Shashi Dharmaratna
+		</td>
+		<td>National Institute Of Business<br/>Management<br/></td>
+		<td>No Twitter Username</td>
+		<td>Colombo, Sri Lanka</td>
+		<td>446</td>
+	</tr>
+	<tr>
+		<td>154</td>
+		<td>
 			<a href="https://github.com/ChamilkaMihiraj2002">
 				<img src="https://avatars.githubusercontent.com/u/120358764?s=72&u=c149318fca3ed6a5740f634a754c9e1319edddfc&v=4" width="24" alt="Avatar of ChamilkaMihiraj2002"> ChamilkaMihiraj2002
 			</a><br/>
@@ -2094,7 +2107,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>445</td>
 	</tr>
 	<tr>
-		<td>154</td>
+		<td>155</td>
 		<td>
 			<a href="https://github.com/Sulakmi-sadeesa">
 				<img src="https://avatars.githubusercontent.com/u/216438312?s=72&u=b1f6f7426ab953089459d06a09f0ab133d8fa433&v=4" width="24" alt="Avatar of Sulakmi-sadeesa"> Sulakmi-sadeesa
@@ -2107,7 +2120,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>442</td>
 	</tr>
 	<tr>
-		<td>155</td>
+		<td>156</td>
 		<td>
 			<a href="https://github.com/Nihadhiyan">
 				<img src="https://avatars.githubusercontent.com/u/176729826?s=72&u=7de5398150c9bf35a6e35f564b1215c697d052f2&v=4" width="24" alt="Avatar of Nihadhiyan"> Nihadhiyan
@@ -2120,7 +2133,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>442</td>
 	</tr>
 	<tr>
-		<td>156</td>
+		<td>157</td>
 		<td>
 			<a href="https://github.com/Liviru-Nava">
 				<img src="https://avatars.githubusercontent.com/u/124782159?s=72&u=780999c2247d3195b821c0dad2a954a37099bae9&v=4" width="24" alt="Avatar of Liviru-Nava"> Liviru-Nava
@@ -2133,7 +2146,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>441</td>
 	</tr>
 	<tr>
-		<td>157</td>
+		<td>158</td>
 		<td>
 			<a href="https://github.com/ImJanindu">
 				<img src="https://avatars.githubusercontent.com/u/75658442?s=72&u=0b6b5fc3536c4f3988c9be2c9107afd913c10fca&v=4" width="24" alt="Avatar of ImJanindu"> ImJanindu
@@ -2146,7 +2159,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>436</td>
 	</tr>
 	<tr>
-		<td>158</td>
+		<td>159</td>
 		<td>
 			<a href="https://github.com/yoosuf">
 				<img src="https://avatars.githubusercontent.com/u/64164?s=72&u=1c504a1bf1c78d77d593bddefd22aa6edf21fdfa&v=4" width="24" alt="Avatar of yoosuf"> yoosuf
@@ -2159,7 +2172,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>433</td>
 	</tr>
 	<tr>
-		<td>159</td>
+		<td>160</td>
 		<td>
 			<a href="https://github.com/chanitha-abey">
 				<img src="https://avatars.githubusercontent.com/u/88194333?s=72&u=4fb1155c7ff0b2bd40eb1097601c618bc4543f58&v=4" width="24" alt="Avatar of chanitha-abey"> chanitha-abey
@@ -2172,7 +2185,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>432</td>
 	</tr>
 	<tr>
-		<td>160</td>
+		<td>161</td>
 		<td>
 			<a href="https://github.com/SadeeshaPerera">
 				<img src="https://avatars.githubusercontent.com/u/121984253?s=72&u=ebadec320f18418876230a4c43f418eb60b193eb&v=4" width="24" alt="Avatar of SadeeshaPerera"> SadeeshaPerera
@@ -2185,7 +2198,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>431</td>
 	</tr>
 	<tr>
-		<td>161</td>
+		<td>162</td>
 		<td>
 			<a href="https://github.com/VansiluKodikara">
 				<img src="https://avatars.githubusercontent.com/u/218458168?s=72&u=0193994b2b59ce9ca1caf2027ff2155f19c2eb39&v=4" width="24" alt="Avatar of VansiluKodikara"> VansiluKodikara
@@ -2198,7 +2211,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>429</td>
 	</tr>
 	<tr>
-		<td>162</td>
+		<td>163</td>
 		<td>
 			<a href="https://github.com/thanoo120">
 				<img src="https://avatars.githubusercontent.com/u/159679070?s=72&u=8d15f9a5e6c0cb7527a8a2124a2a44592a9a0306&v=4" width="24" alt="Avatar of thanoo120"> thanoo120
@@ -2209,19 +2222,6 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>No Twitter Username</td>
 		<td>Colombo</td>
 		<td>428</td>
-	</tr>
-	<tr>
-		<td>163</td>
-		<td>
-			<a href="https://github.com/nirangadh">
-				<img src="https://avatars.githubusercontent.com/u/12935728?s=72&u=e3fa578eece9144e19efa8f3f109937ee1b7bc81&v=4" width="24" alt="Avatar of nirangadh"> nirangadh
-			</a><br/>
-			Niranga Shashi Dharmaratna
-		</td>
-		<td>National Institute Of Business<br/>Management<br/></td>
-		<td>No Twitter Username</td>
-		<td>Colombo, Sri Lanka</td>
-		<td>427</td>
 	</tr>
 	<tr>
 		<td>164</td>
@@ -3110,6 +3110,19 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 	<tr>
 		<td>232</td>
 		<td>
+			<a href="https://github.com/lpsandaruwan">
+				<img src="https://avatars.githubusercontent.com/u/5220773?s=72&u=e44a242496d444a012a6e87b6751418f06baef98&v=4" width="24" alt="Avatar of lpsandaruwan"> lpsandaruwan
+			</a><br/>
+			Lahiru Pathirage
+		</td>
+		<td>No Company</td>
+		<td>No Twitter Username</td>
+		<td>Colombo, Sri Lanka</td>
+		<td>235</td>
+	</tr>
+	<tr>
+		<td>233</td>
+		<td>
 			<a href="https://github.com/RahulDivyanja">
 				<img src="https://avatars.githubusercontent.com/u/128392401?s=72&u=81cb3808676f937e9d99ed56b4b25cbe2644ef47&v=4" width="24" alt="Avatar of RahulDivyanja"> RahulDivyanja
 			</a><br/>
@@ -3121,7 +3134,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>233</td>
 	</tr>
 	<tr>
-		<td>233</td>
+		<td>234</td>
 		<td>
 			<a href="https://github.com/VehanRajintha">
 				<img src="https://avatars.githubusercontent.com/u/90745528?s=72&u=a9a5d6c9d88096be10e55efaa6268f9d6c6173e1&v=4" width="24" alt="Avatar of VehanRajintha"> VehanRajintha
@@ -3134,7 +3147,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>232</td>
 	</tr>
 	<tr>
-		<td>234</td>
+		<td>235</td>
 		<td>
 			<a href="https://github.com/kasuncfdo">
 				<img src="https://avatars.githubusercontent.com/u/84648368?s=72&u=7c37c2947f6719e369734197e629443e9a6a5212&v=4" width="24" alt="Avatar of kasuncfdo"> kasuncfdo
@@ -3145,19 +3158,6 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td><a href="https://twitter.com/kasuncfdo">kasuncfdo</a></td>
 		<td>Colombo, Sri Lanka</td>
 		<td>232</td>
-	</tr>
-	<tr>
-		<td>235</td>
-		<td>
-			<a href="https://github.com/lpsandaruwan">
-				<img src="https://avatars.githubusercontent.com/u/5220773?s=72&u=e44a242496d444a012a6e87b6751418f06baef98&v=4" width="24" alt="Avatar of lpsandaruwan"> lpsandaruwan
-			</a><br/>
-			Lahiru Pathirage
-		</td>
-		<td>No Company</td>
-		<td>No Twitter Username</td>
-		<td>Colombo, Sri Lanka</td>
-		<td>229</td>
 	</tr>
 	<tr>
 		<td>236</td>
@@ -4379,7 +4379,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>No Company</td>
 		<td>No Twitter Username</td>
 		<td>Colombo, Sri Lanka</td>
-		<td>121</td>
+		<td>123</td>
 	</tr>
 	<tr>
 		<td>330</td>
@@ -5333,19 +5333,6 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 	<tr>
 		<td>403</td>
 		<td>
-			<a href="https://github.com/royceregi">
-				<img src="https://avatars.githubusercontent.com/u/154401061?s=72&u=5f95430a63d7e95566b9a32445762372bc90168a&v=4" width="24" alt="Avatar of royceregi"> royceregi
-			</a><br/>
-			Royce Abiel
-		</td>
-		<td>No Company</td>
-		<td><a href="https://twitter.com/royce_abiel">royce_abiel</a></td>
-		<td>Jaffna, Sri Lanka</td>
-		<td>71</td>
-	</tr>
-	<tr>
-		<td>404</td>
-		<td>
 			<a href="https://github.com/achinthabh">
 				<img src="https://avatars.githubusercontent.com/u/144498893?s=72&u=9789a7f03be623358e8b4d1caf8da223a4203ad9&v=4" width="24" alt="Avatar of achinthabh"> achinthabh
 			</a><br/>
@@ -5357,7 +5344,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>71</td>
 	</tr>
 	<tr>
-		<td>405</td>
+		<td>404</td>
 		<td>
 			<a href="https://github.com/Sachin-Mamoru">
 				<img src="https://avatars.githubusercontent.com/u/59449070?s=72&u=942de6cced8991a93509af38f0443a02b188c372&v=4" width="24" alt="Avatar of Sachin-Mamoru"> Sachin-Mamoru
@@ -5367,6 +5354,19 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>University Of Moratuwa </td>
 		<td><a href="https://twitter.com/MamoruSachin">MamoruSachin</a></td>
 		<td>Colombo, Sri Lanka</td>
+		<td>71</td>
+	</tr>
+	<tr>
+		<td>405</td>
+		<td>
+			<a href="https://github.com/royceregi">
+				<img src="https://avatars.githubusercontent.com/u/154401061?s=72&u=5f95430a63d7e95566b9a32445762372bc90168a&v=4" width="24" alt="Avatar of royceregi"> royceregi
+			</a><br/>
+			Royce Abiel
+		</td>
+		<td>No Company</td>
+		<td><a href="https://twitter.com/royce_abiel">royce_abiel</a></td>
+		<td>Jaffna, Sri Lanka</td>
 		<td>71</td>
 	</tr>
 	<tr>
@@ -6971,6 +6971,19 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 	<tr>
 		<td>529</td>
 		<td>
+			<a href="https://github.com/JosephLahiru">
+				<img src="https://avatars.githubusercontent.com/u/44818405?s=72&u=7ea29559240206729c08dd11e121f98f8ab045bc&v=4" width="24" alt="Avatar of JosephLahiru"> JosephLahiru
+			</a><br/>
+			theAlphaGuardian
+		</td>
+		<td>Mythril </td>
+		<td><a href="https://twitter.com/Joe_Rasanjana">Joe_Rasanjana</a></td>
+		<td>Colombo, Sri Lanka</td>
+		<td>28</td>
+	</tr>
+	<tr>
+		<td>530</td>
+		<td>
 			<a href="https://github.com/devnavodhimsara">
 				<img src="https://avatars.githubusercontent.com/u/221843379?s=72&u=441921b471e529587158ac3448bfc4c22aaa8597&v=4" width="24" alt="Avatar of devnavodhimsara"> devnavodhimsara
 			</a><br/>
@@ -6982,7 +6995,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>27</td>
 	</tr>
 	<tr>
-		<td>530</td>
+		<td>531</td>
 		<td>
 			<a href="https://github.com/Thiwanka49">
 				<img src="https://avatars.githubusercontent.com/u/138120662?s=72&u=addd6d695bd55667dd93af7e23e62d3f16f27893&v=4" width="24" alt="Avatar of Thiwanka49"> Thiwanka49
@@ -6995,7 +7008,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>27</td>
 	</tr>
 	<tr>
-		<td>531</td>
+		<td>532</td>
 		<td>
 			<a href="https://github.com/shalithadeshan">
 				<img src="https://avatars.githubusercontent.com/u/50392376?s=72&u=34bbe86763fd0668312746afedb5520882402dbd&v=4" width="24" alt="Avatar of shalithadeshan"> shalithadeshan
@@ -7008,7 +7021,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>27</td>
 	</tr>
 	<tr>
-		<td>532</td>
+		<td>533</td>
 		<td>
 			<a href="https://github.com/luk3Sky">
 				<img src="https://avatars.githubusercontent.com/u/31277903?s=72&u=e4ef979710600cc6d38d86dc27499fe2446b3f25&v=4" width="24" alt="Avatar of luk3Sky"> luk3Sky
@@ -7021,7 +7034,7 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>27</td>
 	</tr>
 	<tr>
-		<td>533</td>
+		<td>534</td>
 		<td>
 			<a href="https://github.com/naveen-98">
 				<img src="https://avatars.githubusercontent.com/u/55675843?s=72&u=1749b77ccd1adfe6c2dd9539ecf54f51c055dea1&v=4" width="24" alt="Avatar of naveen-98"> naveen-98
@@ -7031,19 +7044,6 @@ There are `994 users`  in Sri Lanka. You need at least `22 followers` to be on t
 		<td>Prolab R (pvt) Ltd<br/></td>
 		<td><a href="https://twitter.com/imNaviya">imNaviya</a></td>
 		<td>Kandy</td>
-		<td>27</td>
-	</tr>
-	<tr>
-		<td>534</td>
-		<td>
-			<a href="https://github.com/JosephLahiru">
-				<img src="https://avatars.githubusercontent.com/u/44818405?s=72&u=7ea29559240206729c08dd11e121f98f8ab045bc&v=4" width="24" alt="Avatar of JosephLahiru"> JosephLahiru
-			</a><br/>
-			theAlphaGuardian
-		</td>
-		<td>Mythril </td>
-		<td><a href="https://twitter.com/Joe_Rasanjana">Joe_Rasanjana</a></td>
-		<td>Colombo, Sri Lanka</td>
 		<td>27</td>
 	</tr>
 	<tr>
